@@ -137,7 +137,9 @@ public class TestClass extends Base{
 	    @Test(priority=10)
 	    public void handleWindowPopUpFunctionality() throws InterruptedException {
 	    	homePage.handleWindowPopup();
-	    }
+	    	
+	    	System.out.println("handleWindowPopup");	
+	    	}
 	    
 	    @Test (priority=11)
 	    public void handleMouseHoverFunctionality() throws InterruptedException {
